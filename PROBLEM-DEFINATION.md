@@ -1,2 +1,0 @@
-Design automatic rangoli machine bot and machine should be portable.It must be user friendly machine it should have two design patterns
-it should be less than 1.5kg and the size of the machine should be and it should have only white color it must have indicater to signal completion it should have an 500g of rangoli powder tank to store rangoli and the budjet of the machine should be around 5000.
