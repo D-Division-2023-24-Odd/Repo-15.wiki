@@ -6,11 +6,11 @@ Activity 2.2 subsystem list
 --------------------------
 | SL.NO | Subsystem      |
 |-------|----------------|
-|  1    |                |
-|  2    |                |
-|  3    |                |
-|  4    |                |
-|  5    |                |
+|  1    | sensor               |
+|  2    |  storage              |
+|  3    |   indicator             |
+|  4    |   motion             |
+|  5    |   gripping             |
 
 Activity 3 interaction deatils 
 ------------------------------
