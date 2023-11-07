@@ -3,10 +3,10 @@
 | objective | weights|
 |------------|----------
 | sensor     |        |
-| storage    |  |
-| indicator  |  |
-| motion  |  |
-| gripping   |   |
+| storage    |        |
+| indicator  |        |
+| motion  |  |        | 
+| gripping   |        |
 
 Task2 Write pugh chart for the 4 alternative designs shown in figures 
 ---------------------------------------------------------------------
